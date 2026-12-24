@@ -1,0 +1,276 @@
+/* ========== Accueil ========== */
+
+/* La scène : un instrument sous le projecteur */
+.scene {
+  margin-bottom: 0;
+  padding: 3rem 1.5rem 520px;
+  background-color: #2B0A18;
+  background-image: url("../images/scene.jpg");
+  background-repeat: no-repeat;
+  background-position: 80% bottom;
+  background-size: auto 520px;
+  border-radius: 0;
+  color: #FFFFFF;
+}
+
+.texte-scene h1 {
+  margin-bottom: 1.5rem;
+  color: #FFFFFF;
+  font-size: 3.4rem;
+  line-height: 1;
+}
+
+.texte-scene p {
+  margin-bottom: 2rem;
+  font-size: 1.3rem;
+}
+
+/* Clavier des catégories : une touche blanche par catégorie */
+.clavier {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px;
+  background-color: #2B0A18;
+}
+
+.touche {
+  position: relative;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 1.25rem;
+  background-color: #FFFFFF;
+  border-radius: 0 0 12px 12px;
+  color: #2B0A18;
+  transition: all 0.2s ease;
+}
+
+.touche:hover {
+  background-color: #F6BE3B;
+  color: #2B0A18;
+  text-decoration: none;
+}
+
+.touche img {
+  width: auto;
+  height: 90px;
+}
+
+.note {
+  color: #7A1632;
+}
+
+.nom-touche {
+  font-family: "Caprasimo", Georgia, serif;
+  font-size: 1.4rem;
+}
+
+.touche-noire {
+  display: none;
+}
+
+/* Cartes de produits */
+.liste-produits,
+.categorie {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.carte-produit {
+  overflow: hidden;
+  border: 2px solid #2B0A18;
+  border-radius: 16px;
+}
+
+.prix {
+  margin: 0;
+  color: #7A1632;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.carte-produit .card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.carte-produit h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+/* Le texte prend la place libre : les prix restent alignés */
+.carte-produit .card-text {
+  flex: 1;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.contenu .carte-produit .bouton-achat {
+  padding: 0.4rem 1rem;
+}
+
+/* Instrument à l'affiche */
+.affiche {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem 4rem;
+  margin-bottom: 0;
+  padding: 3rem 1.5rem;
+  background-color: #7A1632;
+  color: #FFFFFF;
+}
+
+.affiche img {
+  width: 560px;
+}
+
+.texte-affiche {
+  max-width: 460px;
+}
+
+.affiche h2 {
+  color: #FFFFFF;
+}
+
+.prix-affiche {
+  color: #F6BE3B;
+  font-family: "Caprasimo", Georgia, serif;
+  font-size: 2.6rem;
+}
+
+/* Trois idées pour choisir */
+.loges {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.loge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.loge img {
+  height: 340px;
+  margin-bottom: 1.5rem;
+  transition: transform 0.4s ease;
+}
+
+.loge:hover img {
+  transform: rotate(-6deg);
+}
+
+.loge h3 {
+  font-size: 1.9rem;
+}
+
+.contenu .loge a {
+  color: #2B0A18;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.contenu .fond-rouge a {
+  color: #F6BE3B;
+}
+
+.fond-rouge {
+  background-color: #7A1632;
+  color: #FFFFFF;
+}
+
+.fond-rouge h2,
+.fond-rouge h3 {
+  color: #FFFFFF;
+}
+
+.fond-jaune {
+  background-color: #F6BE3B;
+}
+
+.fond-rose {
+  background-color: #F2C4CB;
+}
+
+/* ========== Tablettes ========== */
+@media (min-width: 768px) {
+  .categorie,
+  .loges {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .carte-produit h3 {
+    font-size: 1.2rem;
+  }
+}
+
+/* ========== Ordinateurs ========== */
+@media (min-width: 992px) {
+  .scene {
+    padding: 8rem 5% 9rem;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .texte-scene {
+    max-width: 50%;
+  }
+
+  .texte-scene h1 {
+    font-size: 5.6rem;
+  }
+
+  .liste-produits,
+  .categorie {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  /* Le clavier passe de la verticale à l'horizontale */
+  .clavier {
+    flex-direction: row;
+    padding: 0 6px 1.5rem;
+  }
+
+  .touche {
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 0.25rem;
+    height: 400px;
+    padding-bottom: 1.5rem;
+  }
+
+  .touche:hover {
+    transform: translateY(10px);
+  }
+
+  .touche img {
+    height: 220px;
+    margin-bottom: 0.75rem;
+  }
+
+  .touche-noire {
+    display: block;
+    position: absolute;
+    top: 0;
+    right: -38px;
+    z-index: 1;
+    width: 70px;
+    height: 150px;
+    background-color: #2B0A18;
+    border-radius: 0 0 8px 8px;
+  }
+}
