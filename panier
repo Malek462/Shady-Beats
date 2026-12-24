@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panier - Shady Beats</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Outfit:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  
+  <header class="entete">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="">Shady Beats</a>
+
+    
+    <nav class="menu-navigation">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a class="page-active" href="panier.html">Panier</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenu">
+    <h1>Votre panier</h1>
+    <ol class="etapes">
+      <li class="etape-active">Panier</li>
+      <li>Paiement</li>
+      <li>Confirmation</li>
+    </ol>
+
+    <div class="deux-colonnes">
+      <div class="colonne-large conteneur-tableau">
+        <table class="tableau-panier">
+          <caption>Les articles de votre panier</caption>
+          <thead>
+            <tr>
+              <th scope="col">Image</th>
+              <th scope="col">Produit</th>
+              <th scope="col">Quantité</th>
+              <th scope="col">Prix unitaire</th>
+              <th scope="col">Sous-total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><img src="images/produits/guitare-classique.jpg" alt="Guitare classique"></td>
+              <td>Guitare classique</td>
+              <td>1</td>
+              <td>450 DT</td>
+              <td>450 DT</td>
+            </tr>
+            <tr>
+              <td><img src="images/produits/violon.jpg" alt="Violon 4/4"></td>
+              <td>Violon 4/4</td>
+              <td>1</td>
+              <td>780 DT</td>
+              <td>780 DT</td>
+            </tr>
+            <tr>
+              <td><img src="images/produits/baguettes.jpg" alt="Baguettes de tambour"></td>
+              <td>Baguettes de tambour</td>
+              <td>2</td>
+              <td>25 DT</td>
+              <td>50 DT</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row" colspan="4">Total</th>
+              <td>1 280 DT</td>
+            </tr>
+          </tfoot>
+        </table>
+        <a class="btn bouton-secondaire" href="catalogue.html">Continuer mes achats</a>
+        <div class="alert alert-info">Ce panier est un exemple : son contenu est fixe.</div>
+      </div>
+
+      <aside class="billet">
+        <h2>Votre commande</h2>
+        <ul>
+          <li><span>1 × Guitare classique</span> <span>450 DT</span></li>
+          <li><span>1 × Violon 4/4</span> <span>780 DT</span></li>
+          <li><span>2 × Baguettes de tambour</span> <span>50 DT</span></li>
+          <li><span>Livraison</span> <span>Gratuite</span></li>
+        </ul>
+        <div class="total-billet">
+          <p>Total</p>
+          <p class="montant">1 280 DT</p>
+        </div>
+        <a class="btn bouton-achat" href="paiement.html">Passer au paiement</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="pied-page">
+    <div class="colonnes-pied">
+      <div>
+        <p class="nom-pied">Dar Nagham</p>
+        <p>La maison des instruments de musique</p>
+      </div>
+      <div>
+        <p><a href="catalogue.html">Voir le catalogue</a></p>
+        <p><a href="contact.html">Nous contacter</a></p>
+      </div>
+      <div>
+        <p>230 Tekup, Ariana</p>
+        <p>Projet universitaire : boutique fictive</p>
+        <p>Photos : The Metropolitan Museum of Art (CC0)</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
