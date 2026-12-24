@@ -1,0 +1,57 @@
+.deux-colonnes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 2.5rem;
+}
+
+.colonne-large {
+  flex: 2 1 300px;
+}
+
+.formulaire label {
+  display: block;
+  font-weight: bold;
+}
+
+.formulaire input,
+.formulaire textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.7rem 1rem;
+  border: 2px solid #2B0A18;
+  border-radius: 10px;
+}
+
+.formulaire input:focus,
+.formulaire textarea:focus {
+  outline: 3px solid #F6BE3B;
+}
+
+.ligne-champs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+}
+
+.ligne-champs div,
+.choix-paiement {
+  flex: 1 1 220px;
+}
+
+.remarque {
+  margin-top: 1rem;
+}
+
+/* Coordonnées de la boutique */
+.coordonnees {
+  flex: 1 1 280px;
+  padding: 2rem;
+  background-color: #7A1632;
+  border-radius: 16px;
+  color: #FFFFFF;
+}
+
+.coordonnees h2 {
+  color: #F6BE3B;
+}
