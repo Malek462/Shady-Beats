@@ -27,7 +27,7 @@
     </nav>
   </header>
 
-  <!-- La scène : la photo est placée en arrière-plan dans le CSS -->
+  <!-- la photo en dessous du nav -->
   <div class="jumbotron scene">
     <div class="texte-scene">
       <h1>La musique commence ici</h1>
@@ -36,7 +36,7 @@
     </div>
   </div>
 
-  <!-- Clavier des catégories -->
+  <!-- les catégories -->
   <nav class="clavier">
     <a class="touche" href="catalogue.html#guitares">
       <img src="images/accueil-guitare.png" alt="">
@@ -68,6 +68,105 @@
     </a>
   </nav>
 
+    <main>
+    <!-- Produits populaires -->
+    <section class="contenu">
+      <h2>Produits populaires</h2>
+      <div class="liste-produits">
+        <div class="card carte-produit">
+          <img class="card-img-top" src="images/produits/guitare-classique.jpg" alt="Guitare classique">
+          <div class="card-body">
+            <h3 class="card-title">Guitare classique</h3>
+            <p class="card-text">Six cordes en nylon, douces pour débuter.</p>
+            <p class="prix">450 DT</p>
+            <a class="btn bouton-achat" href="produits/guitare-classique.html">Voir le produit</a>
+          </div>
+        </div>
+        <div class="card carte-produit">
+          <img class="card-img-top" src="images/produits/violon.jpg" alt="Violon 4/4">
+          <div class="card-body">
+            <h3 class="card-title">Violon 4/4</h3>
+            <p class="card-text">Un violon taille adulte au son équilibré.</p>
+            <p class="prix">780 DT</p>
+            <a class="btn bouton-achat" href="produits/violon.html">Voir le produit</a>
+          </div>
+        </div>
+        <div class="card carte-produit">
+          <img class="card-img-top" src="images/produits/darbouka-ceramique.jpg" alt="Darbouka en céramique verte">
+          <div class="card-body">
+            <h3 class="card-title">Darbouka en céramique verte</h3>
+            <p class="card-text">Une terre cuite vernie, décorée à la main.</p>
+            <p class="prix">180 DT</p>
+            <a class="btn bouton-achat" href="produits/darbouka-ceramique.html">Voir le produit</a>
+          </div>
+        </div>
+        <div class="card carte-produit">
+          <img class="card-img-top" src="images/produits/piano-droit.jpg" alt="Piano droit à colonnes">
+          <div class="card-body">
+            <h3 class="card-title">Piano droit à colonnes</h3>
+            <p class="card-text">Un meuble en bois rouge et un panneau en tissu.</p>
+            <p class="prix">7 500 DT</p>
+            <a class="btn bouton-achat" href="produits/piano-droit.html">Voir le produit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- affichage des instruments  -->
+    <section class="affiche">
+      <img src="images/accueil-piano.png" alt="Piano à queue en noyer, couvercle ouvert">
+      <div class="texte-affiche">
+        <h2>À l'affiche : le piano à queue en noyer</h2>
+        <p>Les veines dorées du noyer changent avec la lumière. Son timbre chaleureux convient à la musique classique.</p>
+        <p class="prix-affiche">18 500 DT</p>
+        <a class="btn bouton-achat" href="produits/piano-a-queue-noyer.html">Voir le produit</a>
+      </div>
+    </section>
+
+    <!-- Trois idées pour bien choisir -->
+    <section class="contenu">
+      <h2>Quel musicien êtes-vous ?</h2>
+      <div class="loges">
+        <article class="loge fond-jaune">
+          <img src="images/accueil-classique.png" alt="Guitare classique">
+          <h3>Je débute</h3>
+          <p>Des cordes douces pour apprendre vos premiers accords.</p>
+          <a href="produits/guitare-classique.html">Guitare classique</a>
+        </article>
+        <article class="loge fond-rouge">
+          <img src="images/accueil-silencieux.png" alt="Violon silencieux">
+          <h3>Je joue le soir</h3>
+          <p>Un volume faible pour ne pas déranger les voisins.</p>
+          <a href="produits/violon-silencieux.html">Violon silencieux</a>
+        </article>
+        <article class="loge fond-rose">
+          <img src="images/accueil-percussion.png" alt="Darbouka en céramique verte">
+          <h3>Je fais la fête</h3>
+          <p>Un rythme clair que tout le monde peut suivre.</p>
+          <a href="produits/darbouka-ceramique.html">Darbouka en céramique verte</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="pied-page">
+    <div class="colonnes-pied">
+      <div>
+        <p class="nom-pied">Dar Nagham</p>
+        <p>La maison des instruments de musique</p>
+      </div>
+      <div>
+        <p><a href="catalogue.html">Voir le catalogue</a></p>
+        <p><a href="contact.html">Nous contacter</a></p>
+      </div>
+      <div>
+        <p>12 rue des Musiciens, Tunis</p>
+        <p>Projet universitaire : boutique fictive</p>
+        <p>Photos : The Metropolitan Museum of Art (CC0)</p>
+      </div>
+    </div>
+  </footer>
 
 </body>
 </html>
