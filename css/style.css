@@ -1,4 +1,4 @@
-/* ========== Style général ========== */
+
 body {
   background-color: #FFFFFF;
   color: #2B0A18;
@@ -51,7 +51,7 @@ section {
   font-size: 1.25rem;
 }
 
-/* Boutons */
+
 .contenu .bouton-achat,
 .scene .bouton-achat,
 .affiche .bouton-achat {
@@ -61,6 +61,7 @@ section {
   border-radius: 30px;
   color: #2B0A18;
   font-weight: bold;
+  text-decoration: none;
 }
 
 .contenu .bouton-achat:hover,
@@ -76,14 +77,16 @@ section {
   border: 2px solid #7A1632;
   border-radius: 30px;
   font-weight: bold;
+  text-decoration: none;
 }
 
 .contenu .bouton-secondaire:hover {
   background-color: #7A1632;
   color: #FFFFFF;
+  text-decoration: none;
 }
 
-/* ========== En-tête et pied de page ========== */
+
 .entete {
   display: flex;
   flex-wrap: wrap;
@@ -97,6 +100,7 @@ section {
   color: #7A1632;
   font-family: "Caprasimo", Georgia, serif;
   font-size: 1.7rem;
+  text-decoration: none;
 }
 
 .logo:hover {
@@ -123,6 +127,7 @@ section {
   padding: 0.3rem 0.9rem;
   border-radius: 30px;
   color: #2B0A18;
+  text-decoration: none;
 }
 
 .menu-navigation a:hover {
@@ -139,7 +144,6 @@ section {
   background-color: #7A1632;
 }
 
-/* Le clavier est une image répétée en haut du pied de page */
 .pied-page {
   padding: 6rem 1.5rem 2rem;
   background-color: #2B0A18;
