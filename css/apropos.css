@@ -1,0 +1,68 @@
+
+.portee {
+  padding: 0;
+  border-top: 2px solid #2B0A18;
+  list-style: none;
+}
+
+.portee li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.25rem 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 2px solid #2B0A18;
+}
+
+.portee li:hover {
+  background-color: #F6BE3B;
+}
+
+.besoin {
+  width: 100%;
+  font-family: "Caprasimo", Georgia, serif;
+  font-size: 1.4rem;
+}
+ 
+.bloc-image {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem 3rem;
+}
+
+.bloc-image img,
+.bloc-image div {
+  flex: 1 1 300px;
+}
+
+.bloc-image img {
+  width: 300px;
+  border-radius: 16px;
+}
+
+.histoire {
+  padding: 2rem;
+  background-color: #F2C4CB;
+  border-radius: 16px;
+}
+ 
+.bloc-image .vinyle {
+  flex: 0 1 auto;
+  width: 360px;
+  margin: 0 auto;
+  border-radius: 50%;
+  transition: transform 2s ease;
+}
+
+.bloc-image .vinyle:hover {
+  transform: rotate(360deg);
+}
+
+
+@media (min-width: 768px) {
+  .besoin {
+    width: 40%;
+  }
+}
