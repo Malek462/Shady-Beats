@@ -1,0 +1,200 @@
+/* ========== Panier et paiement ========== */
+
+/* Étapes de la commande */
+.etapes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2.5rem;
+  margin-bottom: 2.5rem;
+  padding-left: 1.25rem;
+}
+
+.etape-active {
+  color: #7A1632;
+  font-weight: bold;
+}
+
+.deux-colonnes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 2.5rem;
+}
+
+.colonne-large {
+  flex: 2 1 300px;
+}
+
+/* Résumé en forme de billet de concert */
+.billet {
+  flex: 1 1 280px;
+  padding: 2rem;
+  background-color: #F6BE3B;
+  border-radius: 16px;
+}
+
+.billet ul {
+  padding: 0;
+  list-style: none;
+}
+
+.billet li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.4rem 0;
+}
+
+.total-billet {
+  position: relative;
+  margin: 1.5rem 0;
+  padding-top: 1.5rem;
+  border-top: 3px dashed #2B0A18;
+}
+
+/* Les deux trous ronds du billet */
+.total-billet::before,
+.total-billet::after {
+  content: "";
+  position: absolute;
+  top: -16px;
+  width: 30px;
+  height: 30px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+}
+
+.total-billet::before {
+  left: -47px;
+}
+
+.total-billet::after {
+  right: -47px;
+}
+
+.total-billet p {
+  margin: 0;
+}
+
+.montant {
+  font-family: "Caprasimo", Georgia, serif;
+  font-size: 2.6rem;
+  line-height: 1.2;
+}
+
+.lien-billet {
+  text-decoration: underline;
+}
+
+/* ========== Formulaires (paiement et contact) ========== */
+.formulaire fieldset {
+  margin-bottom: 2rem;
+}
+
+.formulaire legend {
+  color: #7A1632;
+  font-family: "Caprasimo", Georgia, serif;
+  font-size: 1.6rem;
+}
+
+.formulaire label {
+  display: block;
+  font-weight: bold;
+}
+
+.formulaire input,
+.formulaire textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.7rem 1rem;
+  border: 2px solid #2B0A18;
+  border-radius: 10px;
+}
+
+.formulaire input:focus,
+.formulaire textarea:focus {
+  outline: 3px solid #F6BE3B;
+}
+
+.ligne-champs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+}
+
+.ligne-champs div,
+.choix-paiement {
+  flex: 1 1 220px;
+}
+
+/* Les deux grands boutons du mode de paiement */
+.formulaire .choix-paiement {
+  margin: 0.5rem 0;
+  padding: 1.25rem;
+  background-color: #F2C4CB;
+  border: 2px solid #F2C4CB;
+  border-radius: 16px;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.formulaire .choix-paiement:hover {
+  border-color: #7A1632;
+}
+
+.formulaire .choix-paiement input {
+  width: 20px;
+  height: 20px;
+  margin: 0 0.5rem 0 0;
+}
+
+.choix-paiement strong {
+  font-size: 1.3rem;
+}
+
+.choix-paiement span {
+  display: block;
+}
+
+/* Carte bancaire dessinée */
+.zone-carte {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.carte-bancaire {
+  flex: 1 1 260px;
+  padding: 1.5rem;
+  background-color: #7A1632;
+  border-radius: 16px;
+  color: #FFFFFF;
+}
+
+.carte-bancaire p {
+  margin: 0;
+}
+
+.nom-carte {
+  font-family: "Caprasimo", Georgia, serif;
+  font-size: 1.3rem;
+}
+
+.carte-bancaire .numero-carte {
+  margin: 2.5rem 0 1rem;
+  color: #F6BE3B;
+  font-size: 1.35rem;
+}
+
+.champs-carte {
+  flex: 1 1 260px;
+}
+
+.formulaire [readonly] {
+  background-color: #F2C4CB;
+}
+
+.remarque {
+  margin-top: 1rem;
+}
