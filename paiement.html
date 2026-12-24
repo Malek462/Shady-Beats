@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paiement - Shady Beats</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Outfit:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/paiement.css">
+</head>
+<body>
+
+  <header class="entete">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="">Shady Beats</a>
+
+    <nav class="menu-navigation">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a class="page-active" href="panier.html">Panier</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenu">
+    <h1>Paiement</h1>
+    <ol class="etapes">
+      <li>Panier</li>
+      <li class="etape-active">Paiement</li>
+      <li>Confirmation</li>
+    </ol>
+
+    <div class="deux-colonnes">
+      <form class="formulaire colonne-large" action="confirmation.html" method="get">
+        <fieldset>
+          <legend>Vos coordonnées</legend>
+          <div class="ligne-champs">
+              <div>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" required>
+              </div>
+              <div>
+                <label for="prenom">Prénom</label>
+                <input type="text" id="prenom" name="prenom" required>
+              </div>
+          </div>
+          <div class="ligne-champs">
+              <div>
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="nom@exemple.com" required>
+              </div>
+              <div>
+                <label for="telephone">Téléphone</label>
+                <input type="text" id="telephone" name="telephone" required>
+              </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Adresse de livraison</legend>
+          <label for="adresse">Adresse</label>
+          <input type="text" id="adresse" name="adresse" placeholder="Numéro et nom de la rue" required>
+          <div class="ligne-champs">
+              <div>
+                <label for="ville">Ville</label>
+                <input type="text" id="ville" name="ville" required>
+              </div>
+              <div>
+                <label for="code-postal">Code postal</label>
+                <input type="text" id="code-postal" name="code-postal" required>
+              </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Mode de paiement</legend>
+          <div class="ligne-champs">
+            <label class="choix-paiement" for="especes">
+              <input type="radio" id="especes" name="paiement" value="especes" checked>
+              <strong>Espèces</strong>
+              <span>Vous payez à la livraison.</span>
+            </label>
+            <label class="choix-paiement" for="banque">
+              <input type="radio" id="banque" name="paiement" value="banque">
+              <strong>Banque</strong>
+              <span>Vous payez avec votre carte.</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Carte bancaire</legend>
+          <p>À compléter seulement si vous choisissez « Banque ».</p>
+          <div class="zone-carte">
+            <div class="carte-bancaire">
+              <p class="nom-carte">Shady Beats</p>
+              <p class="numero-carte">0000 0000 0000 0000</p>
+              <p>Carte de démonstration</p>
+            </div>
+            <div class="champs-carte">
+              <label for="titulaire">Nom du titulaire</label>
+              <input type="text" id="titulaire" name="titulaire">
+              <label for="numero">Numéro de carte (exemple non modifiable)</label>
+              <input type="text" id="numero" value="0000 0000 0000 0000" readonly>
+            </div>
+          </div>
+        </fieldset>
+
+        <button class="btn bouton-achat" type="submit">Confirmer la commande</button>
+        <p class="remarque">Paiement simulé : aucune somme n'est débitée.</p>
+      </form>
+
+      <aside class="billet">
+        <h2>Votre commande</h2>
+        <ul>
+          <li><span>1 × Guitare classique</span> <span>450 DT</span></li>
+          <li><span>1 × Violon 4/4</span> <span>780 DT</span></li>
+          <li><span>2 × Baguettes de tambour</span> <span>50 DT</span></li>
+          <li><span>Livraison</span> <span>Gratuite</span></li>
+        </ul>
+        <div class="total-billet">
+          <p>Total</p>
+          <p class="montant">1 280 DT</p>
+        </div>
+        <a class="lien-billet" href="panier.html">Modifier le panier</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="pied-page">
+    <div class="colonnes-pied">
+      <div>
+        <p class="nom-pied">Shady Beats</p>
+        <p>La maison des instruments de musique</p>
+      </div>
+      <div>
+        <p><a href="catalogue.html">Voir le catalogue</a></p>
+        <p><a href="contact.html">Nous contacter</a></p>
+      </div>
+      <div>
+        <p>230 Tekup, Ariana</p>
+        <p>Projet universitaire : boutique fictive</p>
+        <p>Photos : The Metropolitan Museum of Art (CC0)</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
