@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Shady Beats</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Outfit:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+
+  <header class="entete">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="">Shady Beats</a>
+
+    <nav class="menu-navigation">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="panier.html">Panier</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a class="page-active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenu">
+    <h1>Contactez-nous</h1>
+    <p class="introduction">Une question sur un instrument ? Remplissez le formulaire ci-dessous.</p>
+
+    <div class="deux-colonnes">
+      <form class="formulaire colonne-large" action="contact.html" method="get">
+        <div class="ligne-champs">
+          <div>
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" required>
+          </div>
+          <div>
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom" required>
+          </div>
+        </div>
+        <div class="ligne-champs">
+          <div>
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="nom@exemple.com" required>
+          </div>
+          <div>
+            <label for="sujet">Sujet</label>
+            <input type="text" id="sujet" name="sujet" required>
+          </div>
+        </div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+        <button class="btn bouton-achat" type="submit">Envoyer</button>
+        <p class="remarque">Formulaire de démonstration : aucun message n'est envoyé.</p>
+      </form>
+
+      <section class="coordonnees">
+        <h2>Nos coordonnées</h2>
+        <p><strong>Adresse</strong><br>230 Tekup, Ariana</p>
+        <p><strong>Téléphone</strong><br>00 000 000</p>
+        <p><strong>E-mail</strong><br>contact@shadybeats.example</p>
+        <p><strong>Horaires</strong><br>Du lundi au samedi, de 9 h à 18 h</p>
+        <p>Ces coordonnées sont fictives.</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="pied-page">
+    <div class="colonnes-pied">
+      <div>
+        <p class="nom-pied">Shady Beats</p>
+        <p>La maison des instruments de musique</p>
+      </div>
+      <div>
+        <p><a href="catalogue.html">Voir le catalogue</a></p>
+        <p><a href="contact.html">Nous contacter</a></p>
+      </div>
+      <div>
+        <p> 230 Tekup, Ariana</p>
+        <p>Projet universitaire : boutique fictive</p>
+        <p>Photos : The Metropolitan Museum of Art (CC0)</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
